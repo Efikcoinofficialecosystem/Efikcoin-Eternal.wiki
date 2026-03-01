@@ -51,3 +51,23 @@ Phase 4: Global Impact Q4 2025 Humanitarian partnerships, educational initiative
 ---
 
 📖 The Story Behind EfikCoin Eternal
+
+Founded by a Nigerian developer who refused to give up after years of technical challenges and scams, EfikCoin Eternal is the culmination of resilience, passion, and a belief that cryptocurrency can truly change lives. Every line of code reflects the founder's commitment to transparency and the dream of a financial system that works for everyone—not just the privileged.
+
+---
+
+🙏 Thank You
+
+We extend our deepest gratitude to the community, early supporters, and everyone who believes in our vision. Your trust fuels our journey. Together, we are building a legacy that will outlast us all.
+
+Coin is life. Life is for everyone. ❤️
+
+---
+
+📝 Submission Notes
+
+· This template can be used for CoinMarketCap, CoinGecko, DexScreener, DappRadar, and similar platforms.
+· For CoinMarketCap/CoinGecko, you'll also need to provide social links, a logo (256x256 PNG), and possibly a short description (under 250 characters).
+· Adjust the roadmap and details as needed.
+
+---
